@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eterna Real Estate | Post Your Requirement</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-building-user"></i> Eterna
+            </a>
+            <div class="nav-links">
+                <a href="listing.html">Buy</a>
+                <a href="listing.html">Sell</a>
+                <a href="requirement.html" class="active">New Project</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="btn btn-outline" aria-label="Sign In">Sign In</button>
+                <div class="mobile-menu-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Requirement Form Section -->
+    <div class="requirement-page">
+        <div class="req-header">
+            <h1>Tell Us What You Need</h1>
+            <p>Post a requirement and our smart system will connect you with the perfect matches.</p>
+        </div>
+
+        <div class="req-card">
+            <form id="requirementForm" class="modal-form">
+                
+                <h3 style="margin-bottom: 20px; font-size:1.2rem; border-bottom:1px solid var(--border-color); padding-bottom:10px;">
+                    1. Basic Requirements
+                </h3>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="reqPropertyType">Property Type *</label>
+                        <select id="reqPropertyType" required>
+                            <option value="">Select an option</option>
+                            <option value="house">Independent House</option>
+                            <option value="apartment">Apartment</option>
+                            <option value="villa">Villa</option>
+                            <option value="plot">Plot / Land</option>
+                            <option value="commercial">Commercial Building</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="reqIntent">I want to</label>
+                        <select id="reqIntent" required>
+                            <option value="buy">Buy</option>
+                            <option value="sell">Sell</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Dynamic fields will be injected here by script.js based on Property Type Selection -->
+                <div id="dynamicFieldsContainer"></div>
+
+                <div class="form-row" style="margin-top: 15px;">
+                    <div class="form-group">
+                        <label for="reqLocation">Preferred Location(s) *</label>
+                        <input type="text" id="reqLocation" required placeholder="e.g. Kozhikode, Ernakulam">
+                    </div>
+                    <div class="form-group">
+                        <label for="reqBudget">Expected Price / Budget *</label>
+                        <input type="text" id="reqBudget" required placeholder="e.g. ₹80 Lacs">
+                    </div>
+                </div>
+
+                <h3 style="margin: 30px 0 20px; font-size:1.2rem; border-bottom:1px solid var(--border-color); padding-bottom:10px;">
+                    2. Your Contact Details
+                </h3>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Full Name *</label>
+                        <input type="text" required placeholder="Enter your name">
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number *</label>
+                        <input type="tel" required placeholder="Enter mobile number">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Email Address (Optional)</label>
+                    <input type="email" placeholder="Enter your email address">
+                </div>
+
+                <button type="submit" class="btn-primary" style="width: 100%; margin-top: 25px; padding: 15px; font-size: 1.1rem; justify-content: center;">
+                    Post Requirement <i class="fa-solid fa-paper-plane" style="margin-left: 8px;"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Eterna Real Estate. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

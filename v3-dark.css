@@ -1,0 +1,354 @@
+/* v3-dark.css - Ultra Luxury Dark Mode Real Estate Theme */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+    --bg-deep: #050505;
+    --bg-card: #121212;
+    --bg-glass: rgba(18, 18, 18, 0.6);
+    --gold-primary: #D4AF37;
+    --gold-hover: #F3E5AB;
+    --text-pure: #FFFFFF;
+    --text-silver: #A3A3A3;
+    --border-dark: #262626;
+    --font-head: 'Playfair Display', serif;
+    --font-body: 'Inter', sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body.luxury-dark {
+    background-color: var(--bg-deep);
+    color: var(--text-pure);
+    font-family: var(--font-body);
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, .brand-logo {
+    font-family: var(--font-head);
+    font-weight: 500;
+}
+
+/* Luxury Nav */
+.luxury-nav {
+    position: fixed;
+    top: 0; width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 4rem;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.9), transparent);
+    z-index: 1000;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.brand-logo {
+    font-size: 2rem;
+    color: var(--gold-primary);
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.brand-logo img { width: 30px; }
+
+.lux-nav-links {
+    display: flex;
+    gap: 40px;
+}
+.lux-nav-links a {
+    color: var(--text-pure);
+    text-decoration: none;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: color 0.3s;
+}
+.lux-nav-links a:hover, .lux-nav-links a.active {
+    color: var(--gold-primary);
+}
+
+.lux-nav-btn {
+    background: transparent;
+    border: 1px solid var(--gold-primary);
+    color: var(--gold-primary);
+    padding: 10px 24px;
+    font-family: var(--font-body);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+.lux-nav-btn:hover {
+    background: var(--gold-primary);
+    color: var(--bg-deep);
+}
+
+/* Edge-to-Edge Hero */
+.lux-hero {
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.lux-hero-video-bg {
+    position: absolute;
+    inset: 0;
+    background-image: url('hero-bg.png');
+    background-size: cover;
+    background-position: center;
+    /* Optional: filter: brightness(0.6); */
+    transform: scale(1.05);
+    animation: slowZoom 20s infinite alternate;
+}
+@keyframes slowZoom {
+    from { transform: scale(1); }
+    to { transform: scale(1.1); }
+}
+
+.lux-hero-gradient {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, rgba(5,5,5,0.2) 0%, rgba(5,5,5,0.9) 100%);
+}
+
+.lux-hero-content {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    max-width: 900px;
+    padding: 0 2rem;
+}
+
+.lux-hero-content h1 {
+    font-size: 5rem;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    text-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.lux-hero-content p {
+    font-size: 1.2rem;
+    color: var(--text-silver);
+    font-weight: 300;
+    letter-spacing: 1px;
+    margin-bottom: 50px;
+}
+
+/* Luxury Glass Search Bar */
+.lux-search-bar {
+    background: rgba(18, 18, 18, 0.4);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    border-radius: 4px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    max-width: 800px;
+    margin: 0 auto;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+.lux-search-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    padding: 0 20px;
+}
+.lux-search-group label {
+    font-family: var(--font-head);
+    color: var(--gold-primary);
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+    font-style: italic;
+}
+.lux-search-group input, .lux-search-group select {
+    background: transparent;
+    border: none;
+    color: white;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    outline: none;
+    width: 100%;
+}
+.lux-search-group input::placeholder { color: rgba(255,255,255,0.4); }
+.lux-search-group select option { background: var(--bg-deep); color: white; }
+
+.lux-search-divider {
+    width: 1px;
+    height: 40px;
+    background: rgba(255,255,255,0.1);
+}
+
+.lux-search-btn {
+    background: var(--gold-primary);
+    color: var(--bg-deep);
+    border: none;
+    padding: 18px 40px;
+    font-family: var(--font-head);
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+.lux-search-btn:hover {
+    transform: scale(1.02);
+    background: var(--gold-hover);
+}
+
+/* Exclusive Estates Section */
+.lux-section {
+    padding: 8rem 4rem;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+.lux-section-header {
+    text-align: center;
+    margin-bottom: 5rem;
+}
+.lux-section-header h2 {
+    font-size: 3rem;
+    color: var(--gold-primary);
+    margin-bottom: 15px;
+}
+.lux-section-header p {
+    color: var(--text-silver);
+    font-weight: 300;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+}
+
+.lux-property-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 40px;
+}
+
+.lux-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-dark);
+    transition: all 0.5s ease;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+.lux-card:hover {
+    border-color: var(--gold-primary);
+    transform: translateY(-10px);
+}
+
+.lux-card-img {
+    height: 300px;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+.lux-card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 1s ease;
+    filter: brightness(0.85);
+}
+.lux-card:hover .lux-card-img img {
+    transform: scale(1.05);
+    filter: brightness(1);
+}
+
+.lux-badge {
+    position: absolute;
+    top: 20px; right: 20px;
+    background: rgba(0,0,0,0.6);
+    border: 1px solid var(--gold-primary);
+    color: var(--gold-primary);
+    font-family: var(--font-head);
+    font-style: italic;
+    padding: 8px 15px;
+    font-size: 0.9rem;
+    backdrop-filter: blur(4px);
+}
+
+.lux-card-details {
+    padding: 2.5rem;
+}
+.lux-card-price {
+    font-family: var(--font-head);
+    font-size: 2rem;
+    color: var(--gold-primary);
+    margin-bottom: 10px;
+}
+.lux-card-title {
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+.lux-card-loc {
+    color: var(--text-silver);
+    font-weight: 300;
+    margin-bottom: 25px;
+    font-size: 0.95rem;
+}
+
+.lux-card-specs {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid var(--border-dark);
+    padding-top: 20px;
+}
+.lux-spec {
+    text-align: center;
+}
+.lux-spec span {
+    display: block;
+    font-family: var(--font-head);
+    font-size: 1.2rem;
+    color: white;
+}
+.lux-spec small {
+    color: var(--text-silver);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Footer Focus */
+.lux-footer {
+    border-top: 1px solid var(--border-dark);
+    padding: 4rem;
+    text-align: center;
+    background: #020202;
+}
+.lux-footer h2 {
+    color: var(--gold-primary);
+    font-size: 2rem;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+.lux-footer p {
+    color: var(--text-silver);
+    font-size: 0.9rem;
+}
+
+@media (max-width: 1024px) {
+    .lux-nav { padding: 1.5rem 2rem; }
+    .lux-nav-links { display: none; }
+    .lux-hero-content h1 { font-size: 3.5rem; }
+    .lux-search-bar { flex-direction: column; gap: 15px; padding: 20px; background: rgba(0,0,0,0.8); }
+    .lux-search-divider { width: 100%; height: 1px; }
+    .lux-search-btn { width: 100%; }
+}
+@media (max-width: 768px) {
+    .lux-section { padding: 4rem 2rem; }
+    .lux-property-grid { grid-template-columns: 1fr; }
+    .lux-hero-content h1 { font-size: 2.8rem; }
+}

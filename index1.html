@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eterna Advanced | Premium Properties</title>
+    <!-- We include both to inherit global button logic, font awesome, etc. but override with v2-styles -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="v2-styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="modern-bento">
+
+    <!-- Dense Compact Navbar -->
+    <nav class="compact-nav">
+        <a href="index1.html" class="logo">
+            <i class="fa-solid fa-chart-pie"></i> Eterna Analytics
+        </a>
+        <div class="nav-filters">
+            <button class="active" onclick="window.location.href='listing.html'">Properties</button>
+            <button onclick="window.location.href='requirement.html'">Post Requirement</button>
+            <button onclick="window.location.href='index.html'">Classic Layout</button>
+        </div>
+        <div class="user-action">
+            <button class="btn btn-primary" style="padding: 8px 18px;"><i class="fa-solid fa-user-circle"></i> Dashboard</button>
+        </div>
+    </nav>
+
+    <div class="dense-container">
+        
+        <!-- BENTO HERO GRID: Packs maximum information in first view -->
+        <header class="bento-hero">
+            <!-- Main Search & Stats Box -->
+            <div class="bento-card bento-search">
+                <div>
+                    <h1>Find Premium Real Estate Masterpieces</h1>
+                    <p>Discover off-market deals and highest-yielding properties in Kerala.</p>
+                </div>
+                
+                <div class="live-stats">
+                    <div>
+                        <h4>1,240+</h4>
+                        <span>Verified Listings</span>
+                    </div>
+                    <div>
+                        <h4>8.5%</h4>
+                        <span>Avg Rental Yield</span>
+                    </div>
+                    <div>
+                        <h4>128</h4>
+                        <span>New this week</span>
+                    </div>
+                </div>
+
+                <div class="advanced-search-box">
+                    <input type="text" placeholder="Search by location (e.g. Kowdiar)">
+                    <select>
+                        <option>All Types</option>
+                        <option>Villas</option>
+                        <option>Commercial</option>
+                    </select>
+                    <button onclick="window.location.href='listing.html'">Search <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Auto-rotating featured visual -->
+            <div class="bento-card bento-featured-image" onclick="window.location.href='details.html'">
+                <div class="bento-featured-overlay">
+                    <div class="content">
+                        <span class="dense-badge" style="position:relative; top:0; left:0; margin-bottom:10px; display:inline-block; background:#2563EB;">Project of the Month</span>
+                        <h3>The Skyline Infinity Deck</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> Pipeline Road, Kochi</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Highlights Quick Boxes -->
+            <div class="bento-card bento-info-1">
+                <i class="fa-solid fa-arrow-trend-up" style="font-size: 2rem; margin-bottom:10px; opacity:0.8;"></i>
+                <h3>+12%</h3>
+                <p>Market Value Surge in Trivandrum Suburbs Q3</p>
+            </div>
+
+            <div class="bento-card bento-info-2">
+                <h4 style="color:#2563EB; margin-bottom:5px;">Top Requested</h4>
+                <h3 style="font-size:1.8rem;">Independent Villas</h3>
+                <p style="color:#71717A; font-size:0.9rem; margin-top:5px;">Supply critically low.</p>
+                <i class="fa-solid fa-house-chimney mini-chart" style="font-size: 6rem; color:#E4E4E7; right:10px; bottom:10px;"></i>
+            </div>
+        </header>
+
+        <!-- DATA-PACKED LISTINGS VIEW -->
+        <main class="details-packed-board">
+            
+            <div class="listings-column">
+                <div class="section-title">
+                    <span>Recent Highly-Rated Listings</span>
+                    <a href="listing.html">View All Map Explorer <i class="fa-solid fa-map"></i></a>
+                </div>
+
+                <div class="dense-list-container">
+                    <!-- Dense Card 1 -->
+                    <div class="dense-property-card" onclick="window.location.href='details.html'">
+                        <div class="dense-img-container">
+                            <!-- Utilizing the global card slider logic -->
+                            <div class="card-slider">
+                                <img src="property-1.png" alt="Prop1">
+                                <img src="property-2.png" alt="Prop1">
+                            </div>
+                            <span class="dense-badge">Ready to Move</span>
+                        </div>
+                        <div class="dense-card-content">
+                            <div>
+                                <div class="dense-head">
+                                    <div>
+                                        <h4>Skyline Ultra-Modern Apartment</h4>
+                                        <p class="loc"><i class="fa-solid fa-map-pin"></i> Kowdiar, Thiruvananthapuram</p>
+                                    </div>
+                                    <div class="dense-price">₹1.45 Cr</div>
+                                </div>
+                                <div class="dense-specs" style="margin-top:12px;">
+                                    <span class="dense-spec-item"><i class="fa-solid fa-bed text-muted"></i> 3 Beds</span>
+                                    <span class="dense-spec-item"><i class="fa-solid fa-bath text-muted"></i> 3 Baths</span>
+                                    <span class="dense-spec-item"><i class="fa-solid fa-chart-area text-muted"></i> 1850 sqft</span>
+                                </div>
+                            </div>
+                            <div class="dense-footer">
+                                <span class="roi-badge"><i class="fa-solid fa-arrow-trend-up"></i> High Yield Potential (7.2%)</span>
+                                <button class="btn btn-outline" style="padding: 5px 15px; font-size:0.8rem;">Request Availability</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dense Card 2 -->
+                    <div class="dense-property-card" onclick="window.location.href='details.html'">
+                        <div class="dense-img-container">
+                            <div class="card-slider">
+                                <img src="property-2.png" alt="Prop2">
+                                <img src="property-3.png" alt="Prop2">
+                            </div>
+                            <span class="dense-badge">Under Construction</span>
+                        </div>
+                        <div class="dense-card-content">
+                            <div>
+                                <div class="dense-head">
+                                    <div>
+                                        <h4>Suburban Family Mansion</h4>
+                                        <p class="loc"><i class="fa-solid fa-map-pin"></i> Edappally, Kochi</p>
+                                    </div>
+                                    <div class="dense-price">₹3.20 Cr</div>
+                                </div>
+                                <div class="dense-specs" style="margin-top:12px;">
+                                    <span class="dense-spec-item"><i class="fa-solid fa-bed text-muted"></i> 5 Beds</span>
+                                    <span class="dense-spec-item"><i class="fa-solid fa-bath text-muted"></i> 4 Baths</span>
+                                    <span class="dense-spec-item"><i class="fa-solid fa-chart-area text-muted"></i> 3200 sqft</span>
+                                </div>
+                            </div>
+                            <div class="dense-footer">
+                                <span class="roi-badge" style="color:#F59E0B; background:rgba(245,158,11,0.1);"><i class="fa-regular fa-clock"></i> Completion 2027</span>
+                                <button class="btn btn-outline" style="padding: 5px 15px; font-size:0.8rem;">Request Availability</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dense Card 3 -->
+                    <div class="dense-property-card" onclick="window.location.href='details.html'">
+                        <div class="dense-img-container">
+                            <div class="card-slider">
+                                <img src="property-3.png" alt="Prop3">
+                                <img src="property-1.png" alt="Prop3">
+                            </div>
+                            <span class="dense-badge" style="background:#2563EB;">New Release</span>
+                        </div>
+                        <div class="dense-card-content">
+                            <div>
+                                <div class="dense-head">
+                                    <div>
+                                        <h4>Infinity View Luxury Villa</h4>
+                                        <p class="loc"><i class="fa-solid fa-map-pin"></i> Kovalam Beach Road</p>
+                                    </div>
+                                    <div class="dense-price">₹5.50 Cr</div>
+                                </div>
+                                <div class="dense-specs" style="margin-top:12px;">
+                                    <span class="dense-spec-item"><i class="fa-solid fa-bed text-muted"></i> 4 Beds</span>
+                                    <span class="dense-spec-item"><i class="fa-solid fa-bath text-muted"></i> 5 Baths</span>
+                                    <span class="dense-spec-item"><i class="fa-solid fa-chart-area text-muted"></i> 4500 sqft</span>
+                                </div>
+                            </div>
+                            <div class="dense-footer">
+                                <span class="roi-badge" style="color:#8B5CF6; background:rgba(139,92,246,0.1);"><i class="fa-solid fa-star"></i> Premium Sea View</span>
+                                <button class="btn btn-outline" style="padding: 5px 15px; font-size:0.8rem;">Request Availability</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Market Widgets Sidebar -->
+            <aside class="analytics-sidebar">
+                <div class="widget-card">
+                    <h4>Market Heatmap</h4>
+                    <div class="market-trend-item">
+                        <span class="loc">Kowdiar</span>
+                        <span class="growth">+8.4%</span>
+                    </div>
+                    <div class="market-trend-item">
+                        <span class="loc">Edappally</span>
+                        <span class="growth">+6.2%</span>
+                    </div>
+                    <div class="market-trend-item">
+                        <span class="loc">Kovalam</span>
+                        <span class="growth">+4.1%</span>
+                    </div>
+                    <div class="market-trend-item">
+                        <span class="loc">Technopark Area</span>
+                        <span class="growth">+11.2%</span>
+                    </div>
+                    <button class="btn btn-primary" style="width:100%; margin-top:15px; padding:8px; font-size:0.85rem;">View Detailed Analytics</button>
+                </div>
+
+                <div class="widget-card">
+                    <h4>Top Performing Agents</h4>
+                    <div class="agent-list">
+                        <div class="agent-item">
+                            <div class="agent-avatar"><i class="fa-solid fa-user-tie"></i></div>
+                            <div class="agent-info">
+                                <h5>Rohan Menon</h5>
+                                <p>42 Deals Closed</p>
+                            </div>
+                        </div>
+                        <div class="agent-item">
+                            <div class="agent-avatar"><i class="fa-solid fa-user-tie"></i></div>
+                            <div class="agent-info">
+                                <h5>Anjali Kumar</h5>
+                                <p>38 Deals Closed</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </main>
+    </div>
+
+    <!-- Reused Modal for Listing Check from app logic -->
+    <div id="availabilityModal" class="modal-overlay">
+        <!-- Kept functional to hook into scripts.js -->
+        <div class="modal-container">
+            <button class="close-modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-header"><h2>Request Availability</h2></div>
+            <form id="availabilityForm" class="modal-form"><button type="submit" id="submitBtn">Send</button></form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

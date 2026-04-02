@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eterna Real Estate | Property Details</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-light">
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-building-user"></i> Eterna
+            </a>
+            <div class="nav-links">
+                <a href="listing.html">Buy</a>
+                <a href="listing.html">Sell</a>
+                <a href="requirement.html">New Project</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="btn btn-outline" aria-label="Sign In">Sign In</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Details Container -->
+    <div class="details-page-container">
+        
+        <!-- Top Title Section -->
+        <div class="details-header-top">
+            <div class="details-title-wrap">
+                <h1>Skyline Ultra-Modern Apartment</h1>
+                <p class="location"><i class="fa-solid fa-location-dot"></i> Kowdiar, Thiruvananthapuram &nbsp; • &nbsp; Ready to Move</p>
+            </div>
+            <div class="details-price-wrap">
+                <h2>₹1.45 Cr</h2>
+                <p>₹7,800/sqft</p>
+            </div>
+        </div>
+
+        <!-- Image Gallery section with zooming -->
+        <div class="details-gallery">
+            <div class="main-image-container" id="mainZoomContainer">
+                <div class="zoom-lens" id="zoomLens"></div>
+                <img src="property-1.png" alt="Property Main Image" id="mainImage" class="zoom-target">
+                <button class="btn-fullscreen" id="openLightboxBtn"><i class="fa-solid fa-expand"></i> Fullscreen</button>
+            </div>
+            
+            <div class="thumbnail-strip">
+                <img src="property-1.png" class="thumb active" data-src="property-1.png" alt="Thumb 1">
+                <img src="property-2.png" class="thumb" data-src="property-2.png" alt="Thumb 2">
+                <img src="property-3.png" class="thumb" data-src="property-3.png" alt="Thumb 3">
+                <div class="thumb-more">
+                    <img src="property-1.png" alt="Thumb More">
+                    <div class="more-overlay">+5 More</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="details-body">
+            <!-- Left Info Area -->
+            <div class="details-content">
+                <div class="quick-facts">
+                    <div class="fact-box">
+                        <i class="fa-solid fa-bed"></i>
+                        <span>3 Bedrooms</span>
+                    </div>
+                    <div class="fact-box">
+                        <i class="fa-solid fa-bath"></i>
+                        <span>3 Bathrooms</span>
+                    </div>
+                    <div class="fact-box">
+                        <i class="fa-solid fa-maximize"></i>
+                        <span>1,850 sqft</span>
+                    </div>
+                    <div class="fact-box">
+                        <i class="fa-solid fa-car"></i>
+                        <span>2 Parking</span>
+                    </div>
+                </div>
+
+                <div class="description-section">
+                    <h3>About this property</h3>
+                    <p>Designed with meticulous attention to detail, this ultra-modern apartment in the heart of Kowdiar offers an unprecedented standard of luxury living. Enjoy panoramic city skyline views through floor-to-ceiling glass windows that bathe the spacious living areas in natural light. The open-concept custom kitchen features state-of-the-art integrated appliances, quartz countertops, and minimalist custom cabinetry.</p>
+                    <p>The master suite serves as a private sanctuary, complete with a walk-in wardrobe and a spa-inspired ensuite bathroom featuring a freestanding soaking tub and rain shower. Smart home automation is integrated seamlessly throughout, controlling lighting, climate, and security with a touch.</p>
+                </div>
+
+                <div class="amenities-section">
+                    <h3>Amenities</h3>
+                    <div class="amenities-grid">
+                        <div class="amenity"><i class="fa-solid fa-person-swimming"></i> Swimming Pool</div>
+                        <div class="amenity"><i class="fa-solid fa-dumbbell"></i> Gymnasium</div>
+                        <div class="amenity"><i class="fa-solid fa-shield-halved"></i> 24/7 Security</div>
+                        <div class="amenity"><i class="fa-solid fa-tree"></i> Landscaped Gardens</div>
+                        <div class="amenity"><i class="fa-solid fa-elevator"></i> High-speed Elevators</div>
+                        <div class="amenity"><i class="fa-solid fa-wifi"></i> Intercom Facility</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Sidebar Sidebar -->
+            <div class="details-sidebar">
+                <div class="agent-card">
+                    <div class="agent-profile">
+                        <div class="agent-avatar"><i class="fa-solid fa-user-tie"></i></div>
+                        <div class="agent-info">
+                            <h4>Rohan Menon</h4>
+                            <p>Eterna Premium Agent</p>
+                        </div>
+                    </div>
+                    <button class="btn-primary" style="width: 100%; margin-bottom: 10px; justify-content:center;">
+                        <i class="fa-solid fa-phone"></i> Contact Agent
+                    </button>
+                    <button class="btn-outline" style="width: 100%; justify-content:center;" onclick="document.getElementById('availabilityModal').classList.add('active'); document.body.style.overflow='hidden';">
+                        Request Availability
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox-overlay" id="lightboxOverlay">
+        <button class="lightbox-close" id="lightboxClose"><i class="fa-solid fa-xmark"></i></button>
+        <button class="lightbox-nav prev" id="lightboxPrev"><i class="fa-solid fa-chevron-left"></i></button>
+        <img src="" id="lightboxImg" class="lightbox-img" alt="Fullscreen Image">
+        <button class="lightbox-nav next" id="lightboxNext"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+
+    <!-- Reused Modal for Listing Check -->
+    <div id="availabilityModal" class="modal-overlay">
+        <div class="modal-container">
+            <button class="close-modal" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-header">
+                <h2>Request Availability Check</h2>
+            </div>
+            <!-- Simulating prefilled details -->
+            <form class="modal-form" id="availabilityForm">
+                <div class="form-row">
+                    <div class="form-group"><label>Name</label><input type="text" required></div>
+                    <div class="form-group"><label>Phone</label><input type="text" required></div>
+                </div>
+                <button type="submit" class="btn-submit-modal" id="submitBtn">Send Request</button>
+            </form>
+            <div id="successState" class="modal-success hidden">
+                <div class="success-icon"><i class="fa-solid fa-check-circle"></i></div>
+                <h3>Request Sent !</h3>
+                <button class="btn-outline-small" id="closeSuccessBtn">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

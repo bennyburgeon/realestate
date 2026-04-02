@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eterna Real Estate | Property Listings</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-building-user"></i> Eterna
+            </a>
+            <div class="nav-links">
+                <a href="listing.html" class="active">Buy</a>
+                <a href="listing.html">Sell</a>
+                <a href="requirement.html">New Project</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="btn btn-outline" aria-label="Sign In">Sign In</button>
+                <button class="btn btn-primary" onclick="window.location.href='requirement.html'">Post property <span>Free</span></button>
+                <div class="mobile-menu-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Listing Page Container -->
+    <div class="listing-page-container">
+        
+        <!-- Sidebar Filters -->
+        <aside class="sidebar-filters">
+            <h3>Filter Properties</h3>
+            
+            <div class="filter-group">
+                <label>Mode</label>
+                <select id="filterMode">
+                    <option value="buy">Buy</option>
+                    <option value="sell">Sell</option>
+                    <option value="commercial">Commercial</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label>Location</label>
+                <input type="text" placeholder="e.g. Thiruvananthapuram" value="Thiruvananthapuram">
+            </div>
+
+            <div class="filter-group">
+                <label>Property Type</label>
+                <select>
+                    <option value="any">Any Type</option>
+                    <option value="apartment">Apartment</option>
+                    <option value="villa">Villa</option>
+                    <option value="house" selected>Independent House</option>
+                    <option value="plot">Plot / Land</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label>Budget</label>
+                <select>
+                    <option value="any">Any Budget</option>
+                    <option value="under_50l">Under ₹50 Lacs</option>
+                    <option value="50l_1cr">₹50 Lacs - ₹1 Cr</option>
+                    <option value="1cr_3cr" selected>₹1 Cr - ₹3 Cr</option>
+                    <option value="above_3cr">Above ₹3 Cr</option>
+                </select>
+            </div>
+
+            <button class="btn-primary" style="width: 100%; justify-content: center;">Apply Filters</button>
+        </aside>
+
+        <!-- Main Content (Listing Grid) -->
+        <main class="content-area">
+            <div class="content-header">
+                <h1>120+ Properties Found in Thiruvananthapuram</h1>
+                <div class="sort-by">
+                    <select>
+                        <option>Relevance</option>
+                        <option>Price: Low to High</option>
+                        <option>Price: High to Low</option>
+                        <option>Newest First</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="listing-grid">
+                <!-- Property Card 1 -->
+                <div class="property-card" data-id="P1001">
+                    <div class="property-image">
+                        <div class="badges">
+                            <span class="badge sale">For Sale</span>
+                            <span class="badge featured">Premium</span>
+                        </div>
+                        <button class="slider-btn prev"><i class="fa-solid fa-chevron-left"></i></button>
+                        <button class="slider-btn next"><i class="fa-solid fa-chevron-right"></i></button>
+                        <div class="card-slider">
+                            <img src="property-1.png" alt="Img 1">
+                            <img src="property-2.png" alt="Img 2">
+                            <img src="property-3.png" alt="Img 3">
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <div class="price">₹1.45 Cr</div>
+                        <h3 class="title">Skyline Ultra-Modern Apartment</h3>
+                        <p class="location"><i class="fa-solid fa-location-dot"></i> Kowdiar, Thiruvananthapuram</p>
+                        <div class="features">
+                            <div class="feature"><i class="fa-solid fa-bed"></i> 3 Beds</div>
+                            <div class="feature"><i class="fa-solid fa-bath"></i> 3 Baths</div>
+                            <div class="feature"><i class="fa-solid fa-maximize"></i> 1,850 sqft</div>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-outline-small view-details">View Details</button>
+                            <button class="btn-primary-small check-avail-btn" 
+                                data-title="Skyline Ultra-Modern Apartment" 
+                                data-location="Kowdiar, Thiruvananthapuram" 
+                                data-price="₹1.45 Cr">
+                                Check Availability
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Property Card 2 -->
+                <div class="property-card" data-id="P1002">
+                    <div class="property-image">
+                        <div class="badges">
+                            <span class="badge sale">For Sale</span>
+                        </div>
+                        <button class="slider-btn prev"><i class="fa-solid fa-chevron-left"></i></button>
+                        <button class="slider-btn next"><i class="fa-solid fa-chevron-right"></i></button>
+                        <div class="card-slider">
+                            <img src="property-2.png" alt="Img 1">
+                            <img src="property-3.png" alt="Img 2">
+                            <img src="property-1.png" alt="Img 3">
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <div class="price">₹3.20 Cr</div>
+                        <h3 class="title">Suburban Family Mansion</h3>
+                        <p class="location"><i class="fa-solid fa-location-dot"></i> Edappally, Kochi</p>
+                        <div class="features">
+                            <div class="feature"><i class="fa-solid fa-bed"></i> 5 Beds</div>
+                            <div class="feature"><i class="fa-solid fa-bath"></i> 4 Baths</div>
+                            <div class="feature"><i class="fa-solid fa-maximize"></i> 3,200 sqft</div>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-outline-small view-details">View Details</button>
+                            <button class="btn-primary-small check-avail-btn"
+                                data-title="Suburban Family Mansion" 
+                                data-location="Edappally, Kochi" 
+                                data-price="₹3.20 Cr">
+                                Check Availability
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Property Card 3 -->
+                <div class="property-card" data-id="P1003">
+                    <div class="property-image">
+                        <div class="badges">
+                            <span class="badge sale">For Sale</span>
+                            <span class="badge featured">Featured</span>
+                        </div>
+                        <button class="slider-btn prev"><i class="fa-solid fa-chevron-left"></i></button>
+                        <button class="slider-btn next"><i class="fa-solid fa-chevron-right"></i></button>
+                        <div class="card-slider">
+                            <img src="property-3.png" alt="Img 1">
+                            <img src="property-1.png" alt="Img 2">
+                            <img src="property-2.png" alt="Img 3">
+                        </div>
+                    </div>
+                    <div class="property-content">
+                        <div class="price">₹5.50 Cr</div>
+                        <h3 class="title">Infinity View Luxury Villa</h3>
+                        <p class="location"><i class="fa-solid fa-location-dot"></i> Kovalam Beach Road</p>
+                        <div class="features">
+                            <div class="feature"><i class="fa-solid fa-bed"></i> 4 Beds</div>
+                            <div class="feature"><i class="fa-solid fa-bath"></i> 5 Baths</div>
+                            <div class="feature"><i class="fa-solid fa-maximize"></i> 4,500 sqft</div>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-outline-small view-details">View Details</button>
+                            <button class="btn-primary-small check-avail-btn"
+                                data-title="Infinity View Luxury Villa" 
+                                data-location="Kovalam Beach Road" 
+                                data-price="₹5.50 Cr">
+                                Check Availability
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            <!-- Pagination Placeholder -->
+            <div style="text-align: center; margin-top: 40px; color: var(--primary-blue); font-weight: 600; cursor: pointer;">
+                Load More Properties <i class="fa-solid fa-arrow-down"></i>
+            </div>
+        </main>
+    </div>
+
+    <!-- Reused Modal for Listing Check -->
+    <div id="availabilityModal" class="modal-overlay">
+        <!-- Exactly the same modal layout from script.js injection points -->
+        <div class="modal-container">
+            <button class="close-modal" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-header">
+                <h2>Request Availability Check</h2>
+                <p>Drop your details below and our agents will get back to you immediately.</p>
+            </div>
+            <div class="modal-property-card">
+                <div class="prop-info">
+                    <h4 id="modalPropTitle">Property Title</h4>
+                    <p id="modalPropLocation"><i class="fa-solid fa-location-dot"></i> Location</p>
+                </div>
+                <div class="prop-price" id="modalPropPrice">₹0</div>
+            </div>
+            <form id="availabilityForm" class="modal-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Full Name *</label>
+                        <input type="text" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number *</label>
+                        <input type="tel" required placeholder="+91 00000 00000">
+                    </div>
+                </div>
+                <button type="submit" class="btn-submit-modal" id="submitBtn">Send Request</button>
+            </form>
+            <div id="successState" class="modal-success hidden">
+                <div class="success-icon"><i class="fa-solid fa-check-circle"></i></div>
+                <h3>Request Sent !</h3>
+                <button class="btn-outline-small" id="closeSuccessBtn">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Minified for listing -->
+    <footer>
+        <div class="footer-bottom" style="margin-top:0; border:none; padding:1rem;">
+            <p>&copy; 2026 Eterna Real Estate. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Simple JS to parse search query string and set form values
+        document.addEventListener('DOMContentLoaded', () => {
+            const urlParams = new URLSearchParams(window.location.search);
+            const loc = urlParams.get('loc');
+            const mode = urlParams.get('mode');
+            if(loc) {
+                document.querySelector('.content-header h1').innerText = `Properties Found in ${loc}`;
+            }
+            if(mode) {
+                const modeSelect = document.getElementById('filterMode');
+                if(modeSelect) modeSelect.value = mode.toLowerCase();
+            }
+        });
+    </script>
+</body>
+</html>
